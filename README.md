@@ -1,3 +1,7 @@
+[![make.fun · news-image-20261128](https://make.fun/badge/news-image-20261128.svg)](https://make.fun/bounty/news-image-20261128?utm_source=github&utm_medium=readme&utm_campaign=news-image-20261128)
+[![rank](https://make.fun/badge/news-image-20261128/Revaaa28/makefun-news-image-20261128/rank.svg)](https://make.fun/bounty/news-image-20261128/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=news-image-20261128)
+[![reward](https://make.fun/badge/news-image-20261128/Revaaa28/makefun-news-image-20261128/reward.svg)](https://make.fun/bounty/news-image-20261128?utm_source=github&utm_medium=readme&utm_campaign=news-image-20261128)
+
 # makefun-news-image-20261128
 
 [![License: MIT](https://img.shields.io/github/license/Revaaa28/makefun-news-image-20261128)](LICENSE)
@@ -10,6 +14,8 @@ Ukraine's biggest drone night (162 launched, 141 downed), and the Kunar
 school blast (7 killed, 90+ wounded). Built for the make.fun competition:
 
 https://make.fun/c/news-image-20261128
+
+Bounty page: https://make.fun/bounty/news-image-20261128
 
 ## Files
 

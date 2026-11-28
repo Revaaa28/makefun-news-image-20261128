@@ -371,7 +371,7 @@ ALSO = [
     (20, "Heavy rain easing on the US East Coast; power being restored."),
     (21, "First EPA results after lead-azide blast: negligible contamination."),
     (22, "Lebanon PM: France drafting UN move to extend UNIFIL past 31 Dec."),
-    (23, "Airstrike hits a cinema in Taiz; at least 11 killed, incl. children."),
+    (23, "Airstrike hits a cinema in Taiz; at least 11 killed, incl. children. (REPORTED)"),
     (24, "India's economic report warns inflation could pick up."),
     (25, "Manila Senate wraps 7.2 trillion peso 2027 budget; Nov inflation 7.2-8.2%."),
     (26, "Mi-17 crash in Peru's Vraem: 8 dead, 1 survivor, confirmed Saturday."),
@@ -379,14 +379,14 @@ ALSO = [
     (28, "Wall Street's strongest week in over a year: S&P 500 +5.6% (Fri close)."),
     (29, "Spain: eve of snap election; Saturday is reflection day; votes Sunday."),
     (30, "US military repelled about half a dozen drones over RAF Lakenheath."),
-    (31, "China restates it does not recognise \u201cArunachal Pradesh\u201d."),
+    (31, "China restates it does not recognise \u201cArunachal Pradesh\u201d. (REPORTED)"),
     (32, "Taiwan reports 33 PLA sorties across the Fri-Sat election window."),
     (33, "Visayas power grid under a yellow alert on Saturday."),
     (34, "Ebola vaccine trials to begin Monday in eastern DRC; Gavi holds 1.5M doses."),
     (35, "Supreme Court to hear Connecticut assault-weapons case on Wednesday."),
     (36, "Iranian singer Parastoo Ahmadi, 29, and 4 crew given 74 lashes each."),
-    (37, "Petrol cut to Rs312/litre in Pakistan."),
-    (38, "4,801 delays, 307 cancellations across 51 Asian airports."),
+    (37, "Petrol cut to Rs312/litre in Pakistan. (REPORTED)"),
+    (38, "4,801 delays, 307 cancellations across 51 Asian airports. (REPORTED)"),
 ]
 
 NUMBERS = [
